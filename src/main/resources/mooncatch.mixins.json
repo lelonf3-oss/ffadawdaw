@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "de.mooncatch.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "ClientWorldPropertiesMixin",
+    "EntityMixin",
+    "GameRendererMixin",
+    "HeldItemRendererMixin",
+    "KeyboardInputMixin",
+    "MinecraftClientMixin",
+    "WorldMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

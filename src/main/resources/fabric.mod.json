@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "mooncatch",
+  "version": "${version}",
+  "name": "Moon Catch",
+  "description": "I caught the moon. /mooncatch start",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["de.mooncatch.MoonCatchMod"] },
+  "mixins": ["mooncatch.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
